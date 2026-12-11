@@ -2,7 +2,7 @@ package model
 
 import "time"
 
-const BackTraceVersion = "v0.0.21"
+const BackTraceVersion = "v0.0.22"
 
 var EnableLoger = false
 
