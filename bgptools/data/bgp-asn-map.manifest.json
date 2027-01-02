@@ -1,7 +1,7 @@
 {
   "schema": "backtrace.asn-metadata-manifest/v1",
   "file": "bgp-asn-map.json",
-  "count": 84,
-  "sha256": "f681dd78d55c27d4615d2e705de9bde24d111e8897d37a489b91e263f27f1a66",
-  "generated_at": "2026-07-21T15:33:49.459211Z"
+  "count": 85,
+  "sha256": "48c3672549b4ec92c69e84593796dd3c528015766a447c1486575d5ac506b3fa",
+  "generated_at": "2027-01-02T10:42:13.132673947Z"
 }

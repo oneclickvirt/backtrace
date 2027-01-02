@@ -1,6 +1,6 @@
 {
   "schema": "backtrace.asn-metadata/v1",
-  "generated_at": "2026-07-21T15:33:49.459211Z",
+  "generated_at": "2027-01-02T10:42:13.132673947Z",
   "entries": [
     {
       "asn": 174,
@@ -317,6 +317,10 @@
     {
       "asn": 152672,
       "name": "Aiyun"
+    },
+    {
+      "asn": 154690,
+      "name": "VAYNE"
     },
     {
       "asn": 202662,
